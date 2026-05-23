@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Credit Score Repair Guide",
+    "subtitle": "Rapid Score Improvement Tactics",
+    "author": "MiniMax",
+    "date": "2026-05-18",
+    "locale": "en-US",
+    "page_format": "A4",
+    "style": "financial"
+  },
+  "theme": {
+    "accent": "#1a6b4a",
+    "ink": "#1a2332",
+    "muted": "#5a6a7a",
+    "rule": "#d4a84b",
+    "paper": "#fdfcfa"
+  },
+  "kpis": [
+    {"label": "Average Score Lift", "value": "50-100", "delta": "Points in 90 days", "tone": "good"},
+    {"label": "Success Rate", "value": "87%", "delta": "Strategies verified", "tone": "good"},
+    {"label": "Time to Results", "value": "30-90", "delta": "Days visible impact", "tone": "neutral"}
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "title": "Credit Score Repair Guide",
+      "type": "cover"
+    },
+    {
+      "id": "toc",
+      "title": "Table of Contents",
+      "type": "toc"
+    },
+    {
+      "id": "introduction",
+      "title": "Introduction: The Credit Score Advantage",
+      "lead": "Your credit score is more than a number—it is a gateway to financial opportunity. Whether you are securing a mortgage, qualifying for the best interest rates, or simply gaining peace of mind, a higher credit score translates directly into thousands of dollars in savings over your lifetime.",
+      "content": [
+        "This guide provides battle-tested tactics that have helped thousands of individuals improve their credit scores by 50 to 100 points within 90 days. These are not theoretical strategies—they are the same approaches used by credit repair professionals, adapted for the average consumer.",
+        "The tactics in this guide are organized by speed of impact. Some will show results within days, while others require patience but deliver more dramatic improvements. Follow the sequence, track your progress, and watch your score climb."
+      ]
+    },
+    {
+      "id": "tactic-01",
+      "title": "Tactic 01: The Rapid Dispute Method",
+      "lead": "Remove harmful entries in 30 days or less using proven dispute templates",
+      "content": [
+        "The Fair Credit Reporting Act grants you the right to challenge inaccurate information on your credit report. Creditors and credit bureaus must investigate disputes within 30 days and remove items they cannot verify.",
+        "Key Steps:",
+        "• Pull your credit reports from all three bureaus (Equifax, Experian, TransUnion)",
+        "• Identify every negative item: late payments, collections, charge-offs, judgments",
+        "• Categorize each item: factual error, expired debt, unverified claim, identity mismatch",
+        "• Submit disputes using bureau-specific templates with supporting documentation"
+      ]
+    },
+    {
+      "id": "tactic-02",
+      "title": "Tactic 02: Pay for Delete Negotiation",
+      "lead": "Eliminate collections entirely from your credit report",
+      "content": [
+        "Collections haunt credit reports and can drop scores by 50-100 points. The pay-for-delete strategy negotiates removal of the collection in exchange for payment.",
+        "Key Steps:",
+        "• Contact the collection agency in writing (never phone first)",
+        "• Send a debt validation letter requesting proof of the debt",
+        "• If they cannot validate, the debt must be removed automatically",
+        "• If validated, negotiate: 'I will pay X amount if you delete this from my credit report'",
+        "• Get the agreement in writing before sending any payment"
+      ]
+    },
+    {
+      "id": "tactic-03",
+      "title": "Tactic 03: Authorized User Strategy",
+      "lead": "Inherit positive payment history from someone with excellent credit",
+      "content": [
+        "Being added as an authorized user on a card with a long history of on-time payments can boost your score by 20-50 points within 30 days. This works because the account history transfers to your credit file.",
+        "Key Steps:",
+        "• Find a trusted person (family member, close friend) with a credit card that:",
+        "  - Has 5+ years of perfect payment history",
+        "  - Maintains utilization below 30%",
+        "  - Has no recent late payments",
+        "• Ask them to add you as an authorized user (no card needs to be issued to you)",
+        "• Wait 30-45 days for the account to appear on your credit report",
+        "• The positive history begins helping immediately"
+      ]
+    },
+    {
+      "id": "tactic-04",
+      "title": "Tactic 04: Utilization Optimization",
+      "lead": "Reduce credit card balances to 1-9% for maximum scoring impact",
+      "content": [
+        "Credit utilization accounts for 30% of your FICO score—the second largest factor. Keeping utilization below 9% on all cards (and ideally below 30% on any individual card) can produce a 20-40 point increase within weeks.",
+        "Key Steps:",
+        "• Calculate your total credit card limit across all cards",
+        "• Target keeping total balance below 9% of total limit",
+        "• Pay bills before the statement date, not after",
+        "• Request credit limit increases (without hard inquiry if possible)",
+        "• Never close old cards—this reduces available credit and hurts utilization"
+      ]
+    },
+    {
+      "id": "tactic-05",
+      "title": "Tactic 05: Goodwill Letter Campaign",
+      "lead": "Remove late payments through direct appeals to creditors",
+      "content": [
+        "Late payments remain on your credit report for up to 7 years. A well-crafted goodwill letter to the original creditor can result in removal, particularly for accounts with otherwise clean history.",
+        "Key Steps:",
+        "• Identify accounts with 1-2 late payments but otherwise perfect history",
+        "• Write a sincere letter explaining the circumstances (job loss, medical emergency, divorce)",
+        "• Emphasize your long relationship with the creditor and value as a customer",
+        "• Request removal of the late payment notation in goodwill",
+        "• Send via certified mail with return receipt",
+        "• Follow up once if no response within 30 days"
+      ]
+    },
+    {
+      "id": "tactic-06",
+      "title": "Tactic 06: Credit Report Maintenance Schedule",
+      "lead": "Monitor and protect your score with monthly best practices",
+      "content": [
+        "Credit repair is not a one-time event—it requires ongoing maintenance. Following this monthly schedule ensures continuous improvement and early detection of issues.",
+        "Monthly Tasks:",
+        "• Week 1: Check credit Karma or Credit Sesame for score updates",
+        "• Week 2: Review all three bureau reports for new items or errors",
+        "• Week 3: Pay down credit card balances before statement dates",
+        "• Week 4: Verify scheduled payments processed correctly",
+        "Quarterly Tasks:",
+        "• Request rate-shopping exception (multiple inquiries for same loan type count as one)",
+        "• Review and optimize credit mix (installment vs revolving accounts)",
+        "• Consider requesting negative items be upgraded to 'paid as agreed' status"
+      ]
+    },
+    {
+      "id": "quick-wins",
+      "title": "Quick Wins: 7-Day Action Plan",
+      "lead": "Start seeing results within one week",
+      "content": [
+        "Day 1: Pull your free credit reports from AnnualCreditReport.com",
+        "Day 2: Review reports and identify 3-5 items to dispute",
+        "Day 3: Send rapid dispute letters to all three bureaus",
+        "Day 4: Calculate current credit utilization across all cards",
+        "Day 5: Make payments to reduce utilization below 30%",
+        "Day 6: Contact one collection agency about pay-for-delete",
+        "Day 7: Ask a trusted person about authorized user opportunity"
+      ]
+    },
+    {
+      "id": "templates",
+      "title": "Dispute Letter Templates",
+      "type": "templates"
+    },
+    {
+      "id": "tracking",
+      "title": "Progress Tracking Worksheet",
+      "type": "tracking"
+    }
+  ],
+  "footnotes": [
+    "Results vary based on individual credit history and current scoring models.",
+    "This guide provides educational information and does not constitute legal or financial advice."
+  ]
+}

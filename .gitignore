@@ -1,0 +1,21 @@
+# Temporary files
+*.pyc
+__pycache__/
+.env
+
+# Virtual environments
+venv/
+pdfenv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# Mac
+.DS_Store
+
+# Temporary
+tmp/
+temp/
+*.log
